@@ -112,7 +112,7 @@ nav .nav-cta:hover { color: var(--navy); background: #d7b158; }
 .hero h1 { font-size: clamp(2.4rem, 5vw, 3.8rem); max-width: 16ch; margin-bottom: .4em; text-wrap: balance; }
 .hero .lede { font-size: clamp(1.1rem, 2vw, 1.3rem); max-width: 46ch; color: var(--on-dark-soft); }
 
-.actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 2rem; }
+.actions { gap: 14px; flex-wrap: wrap; margin-top: 2rem; }
 .btn {
   display: inline-flex; align-items: center; justify-content: center;
   min-width: 216px; min-height: 50px; text-align: center; text-decoration: none;
@@ -148,6 +148,7 @@ nav .nav-cta:hover { color: var(--navy); background: #d7b158; }
 }
 .card { display: flex; flex-direction: column; align-items: flex-start; }
 .card p:last-child { margin-bottom: 0; }
+.card p:has(+ .btn) { margin-bottom: 1.4rem; }
 .card > .btn, .card > .actions { margin-top: auto; }
 .card > pre { width: 100%; margin-bottom: 1.25rem; }
 /* Bullets */
@@ -229,7 +230,6 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--gold); outline
 .chart tbody th { width: 24%; font-family: var(--serif); font-size: 1.18rem; line-height: 1.4; color: var(--ink); }
 .chart td { width: 38%; }
 .chart tbody tr + tr > * { border-top: 1px solid var(--line); }
-.chart.links td:last-child { width: 26%; }
 .none { color: #6b7080; }
 
 pre {
@@ -280,7 +280,7 @@ details p { max-width: 66ch; }
   .panel > div { padding: 22px 20px; }
   .panel > div + div { border-left: 0; border-top: 1px solid #d5cdb9; }
   .chart thead { display: none; }
-  .chart, .chart tbody, .chart tr, .chart tbody th, .chart td, .chart.links td:last-child { display: block; width: 100%; }
+  .chart, .chart tbody, .chart tr, .chart tbody th, .chart td { display: block; width: 100%; }
   .chart tr { padding: 18px 20px; }
   .chart tbody tr + tr { border-top: 1px solid var(--line); }
   .chart tbody tr + tr > * { border-top: 0; }
