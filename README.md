@@ -4,11 +4,20 @@ Static website for Kehillah Labs, hosted on GitHub Pages. Plain HTML and CSS: no
 
 ## Files
 
-- `index.html`: the whole site (single page)
-- `styles.css`: styles
+- `index.html`: home page
+- `shulnet/`: ShulNET, for congregations (demo and self-hosting)
+- `ai/`: AI advisory, for Jewish leaders
+- `support/`: donors and funders
+- `volunteer/`: volunteers
+- `about/`: founder and founding board
+- `styles.css`: styles for every page
 - `assets/`: images
 - `CNAME`: custom domain for GitHub Pages
 - `.nojekyll`: tells GitHub Pages to serve files as-is
+
+The header and footer are repeated in every page, so change them in all six files.
+
+The ShulNET screenshots in `assets/` show seeded sample data, not a real congregation.
 
 ## Preview locally
 
