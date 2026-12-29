@@ -19,6 +19,14 @@ The header and footer are repeated in every page, so change them in all six file
 
 The ShulNET screenshots in `assets/` show seeded sample data, not a real congregation.
 
+## After changing styles.css
+
+Browsers keep `styles.css` for hours, so each page links to it with a version. Run this before committing, then commit the pages along with the stylesheet:
+
+```sh
+./update-css-version.sh
+```
+
 ## Preview locally
 
 ```sh

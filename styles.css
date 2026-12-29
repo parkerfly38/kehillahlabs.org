@@ -207,7 +207,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--gold); outline
 .section-head .intro { margin: 0; }
 .section-head .btn { flex: none; }
 .panel {
-  display: grid; grid-template-columns: repeat(3, 1fr); overflow: hidden;
+  display: grid; grid-template-columns: repeat(3, 1fr); overflow: hidden; margin-top: 2rem;
   background: var(--paper); border: 1px solid #d5cdb9; border-radius: var(--radius);
 }
 .panel > div { padding: 26px 28px; }
